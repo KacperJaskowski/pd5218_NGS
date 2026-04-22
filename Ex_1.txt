@@ -1,0 +1,9 @@
+conda create -n SRA_tools -c bioconda -c conda-forge sra-tools -y
+conda activate SRA_tools
+vdb-config --restore-defaults
+prefetch SRR25629155
+fasterq-dump --split-files SRR25629155
+gzip SRR25629155_1.fastq SRR25629155_2.fastq
+zcat SRR25629155_1.fastq.gz | head -n 10
+
+Zidentyfikowany numer ID flow celli: HLY7WDRX2
