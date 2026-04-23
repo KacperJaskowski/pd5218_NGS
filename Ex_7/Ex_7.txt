@@ -1,0 +1,9 @@
+  328  conda install -c bioconda samtools -y
+  329  samtools view -S -b Ecoli_rep1.sam > Ecoli_rep1.bam
+  330  samtools sort Ecoli_rep1.bam -o Ecoli_rep1_sorted.bam
+  331  samtools index Ecoli_rep1_sorted.bam
+  332  du -h Ecoli_rep1.sam Ecoli_rep1.bam Ecoli_rep1_sorted.bam
+  333  nano bam.sh
+  334  chmod +x bam.sh
+  335  ./bam.sh
+  342  history > Ex_7.txt
