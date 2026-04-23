@@ -1,0 +1,13 @@
+  155  conda install -c bioconda fastqc -y
+  156  mkdir -p raporty_QC
+  157  fastqc -t 4 -o raporty_QC SRR25629155_1.fastq.gz SRR25629155_2.fastq.gz
+  159  cd raporty_QC
+  160  ls
+  161  cp ~/raporty_QC/SRR25629155_1_fastqc.html ~/pd5218_NGS
+  166  cp ~/raporty_QC/SRR25629155_2_fastqc.html ~/pd5218_NGS
+  167  ls
+  168  git add .
+  169  git commit -m "Ex_2"
+  170  git pull
+  171  git push
+  174  history > Ex_2.txt
