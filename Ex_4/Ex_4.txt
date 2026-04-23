@@ -1,0 +1,9 @@
+  228  conda install -c bioconda trimmomatic -y
+  229  conda tos accept --channel https://repo.anaconda.com/pkgs/main
+  230  conda tos accept --channel https://repo.anaconda.com/pkgs/r
+  231  conda install -c bioconda trimmomatic -y
+  232  trimmomatic PE -threads 4 -phred33     SRR25629155_1.fastq.gz SRR25629155_2.fastq.gz     SRR25629155_1_trimmed.fastq.gz SRR25629155_1_unpaired.fastq.gz     SRR25629155_2_trimmed.fastq.gz SRR25629155_2_unpaired.fastq.gz     LEADING:20 TRAILING:20 SLIDINGWINDOW:5:20 MINLEN:50
+  233  mkdir -p trimmed_qc
+  234  fastqc SRR25629155_1_trimmed.fastq.gz SRR25629155_2_trimmed.fastq.gz -o trimmed_qc/
+  237  cp -r trimmed_qc pd5218_NGS
+  243  history > Ex_4.txt
