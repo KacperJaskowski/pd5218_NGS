@@ -1,0 +1,10 @@
+  181  conda install -c conda-forge -c bioconda multiqc python=3.10 -y
+  188  prefetch SRR25629154 SRR25629153
+  189  fasterq-dump --split-files SRR25629154
+  190  fasterq-dump --split-files SRR25629153
+  191  gzip SRR25629154*.fastq SRR25629153*.fastq
+  192  mkdir -p fastqc_results
+  193  fastqc -t 6 *.fastq.gz -o fastqc_results/
+  194  multiqc fastqc_results/ -o multiqc_report/
+  203  cp -r ~/multiqc_report ~/pd5218_NGS
+  208  history > Ex_3.txt

@@ -1,0 +1,7 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	SRR25629153_1	/home/kacper/fastqc_results/SRR25629153_1_fastqc.zip
+FastQC	all_sections	SRR25629153_2	/home/kacper/fastqc_results/SRR25629153_2_fastqc.zip
+FastQC	all_sections	SRR25629154_1	/home/kacper/fastqc_results/SRR25629154_1_fastqc.zip
+FastQC	all_sections	SRR25629154_2	/home/kacper/fastqc_results/SRR25629154_2_fastqc.zip
+FastQC	all_sections	SRR25629155_1	/home/kacper/fastqc_results/SRR25629155_1_fastqc.zip
+FastQC	all_sections	SRR25629155_2	/home/kacper/fastqc_results/SRR25629155_2_fastqc.zip
