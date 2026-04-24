@@ -1,0 +1,2 @@
+L50: 1 – pojedynczy, najdłuższy contig stanowi ponad połowę (co najmniej 50%) całkowitej długości genomu
+N50: 3 207 232 – największy fragment ma aż 3,2 miliona par zasad.
